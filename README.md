@@ -20,7 +20,7 @@ Người chơi phải chiến đấu với các đợt quái vật liên tục x
 
 ### Infinite Map
 
-Map được sinh và hủy động dựa trên vị trí của người chơi nhằm tạo cảm giác thế giới vô hạn.
+Map được tải và giải phóng động dựa trên vị trí của người chơi nhằm tạo cảm giác thế giới vô hạn.
 
 ### Enemy AI
 
@@ -34,16 +34,10 @@ Tái sử dụng Enemy và Bullet thay vì Instantiate/Destroy liên tục để
 
 * Unity
 * C#
-* Git
-* GitHub
 
-## Video Gameplay
+## Video và hình ảnh gameplay
 
-Sẽ cập nhật sau.
-
-## Hình ảnh Gameplay
-
-Sẽ cập nhật sau.
+https://drive.google.com/drive/u/1/folders/1XUNTT7WgJ9kRG4qJpRaHLkwv9z8BtUob
 
 ## Phiên bản Unity
 
